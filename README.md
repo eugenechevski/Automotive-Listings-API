@@ -1,9 +1,5 @@
 # Automotive Listings API
 
-Portfolio-ready REST API that mirrors the resume line:
-
-> “Automotive Listings API | Node.js, Express, MongoDB, AWS – Created a scalable REST API for managing vehicle inventory and user data with secure endpoints. Integrated image uploads to AWS S3 and implemented validation middleware for data integrity. Achieved 99.9 percent uptime during test deployment with Docker and AWS Elastic Beanstalk.”
-
 ## Tech Stack
 - Node.js, Express 5
 - MongoDB + Mongoose
